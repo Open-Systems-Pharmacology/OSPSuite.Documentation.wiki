@@ -97,7 +97,7 @@ else if (distribution is lognormal)
   Return exp(Mean + Deviation*perturbation)
  end if
 ```
-* The skin volume is scaled  differently according to the following formula
+* The randomly generated skin volume is then adjusted based on the input weight according to the following formula 
 ```
 Organ_skin.Volume = Organ_skin.Volume * (inputBodyWeight / (meanBodyWeight * hrel^2))^1/2
 ```
