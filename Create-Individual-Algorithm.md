@@ -94,7 +94,7 @@ generated above. That means that for each organ, we generate a new volume value 
 if(distribution is normal)
   Return Mean + Deviation *perturbation
 else if (distribution is lognormal)
-  Return exp(Mean + Deviation*perturbation)
+  Return Mean * exp(Log(Deviation) * perturbation)
  end if
 ```
 * The randomly generated skin volume is then adjusted based on the input weight according to the following formula 
