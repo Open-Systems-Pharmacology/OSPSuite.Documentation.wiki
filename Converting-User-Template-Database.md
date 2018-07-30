@@ -5,7 +5,7 @@
 ## Why is a manual conversion required?
 Starting with version 7.4 of the Open Systems Pharmacology Suite, and more specifically of PK-Sim, a new database system was introduced to enable 64-bit support. 
 
-Until version 7.3, the user template database was implemented using a Microsoft Access Database. Starting with 7.4 and the migration to a 64 bit only version of PK-Sim, Microsoft Access is not supported anymore. As a result, no automatic conversion could be implemented.
+Until version 7.3, the user template database was implemented using a Microsoft Access Database. With the migration to a `64 bit only` version of PK-Sim, Microsoft Access is not supported anymore. As a result, no automatic conversion could be implemented.
 
 ## How to convert
 
@@ -35,4 +35,4 @@ At that stage, you should have a PK-Sim project containing all building blocks t
 5. Repeat the same procedure with all remaining building block types (Populations, Compounds, Formulations, Administration Protocols, Events and Observed Data)
 
 
-At that stage, your template database was fully converted from 7.3 to 7.4. Well done!
+At that stage, your template database is fully converted. Well done!
