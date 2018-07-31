@@ -12,12 +12,16 @@ Up to and including version 7.3, the user template database was implemented usin
 ### Import all templates into a 7.3 project
 1. Open PK-Sim Version 7.3
 1. Right click on the `Individuals` folder in the building block explorer and select `Load from Template...`
+
 ![image](https://user-images.githubusercontent.com/1041237/43412659-ec9e6d74-93fb-11e8-8288-d646f47df556.png)
-1. If a message is shown indicating that no template is available in the template database, proceed with the next building block folder. 
-1. Otherwise, select all `Individual` building blocks available under the `User Templates` node. 
+
+3. If a message is shown indicating that no template is available in the template database, proceed with the next building block folder (`Populations`). 
+4. Otherwise, select all `Individual` building blocks available under the `User Templates` node (select with the mouse  holding the SHIFT key). 
+
 ![image](https://user-images.githubusercontent.com/1041237/43412926-a4fed00c-93fc-11e8-8539-5bb8d5775511.png)
-1. Click OK. This will import all template individuals into your project
-1. Repeat the same procedure with all remaining building block folders (Populations, Compounds, Formulations, Administration Protocols, Events and Observed Data)
+
+5. Click OK. This will import all template individuals into your project
+6. Repeat the same procedure with all remaining building block folders (Populations, Compounds, Formulations, Administration Protocols, Events and Observed Data)
 
 At this stage, you should have a PK-Sim project containing all building blocks that were previously saved as templates in the database. Save the project. Please remember the location as you will need to load the project in the next steps. Close PK-Sim.
 
