@@ -1,6 +1,6 @@
 # Important Note Regarding User Template Database migration from 7.3 to 7.4 and above
 
-**Note:** This is only relevant if you have saved building blocks as templates in the user template database in version 7.3 or earlier of PK-Sim. The first step of the conversion requires version 7.3 installed on your machine and should therefore be performed **BEFORE UPDATING TO 7.4**. 
+**Note:** This is only relevant if you have saved building blocks as templates in the user template database in version 7.3 or earlier of PK-Sim. The first step of the migration requires version 7.3 installed on your machine and should therefore be performed **BEFORE UPDATING TO 7.4**. 
 
 ## Why is a manual conversion required?
 As of version 7.4 of the Open Systems Pharmacology Suite, and more specifically PK-Sim, a new database system was introduced to enable 64-bit support. 
