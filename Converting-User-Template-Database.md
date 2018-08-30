@@ -15,7 +15,7 @@ Up to and including version 7.3, the user template database was implemented usin
 
 ![image](https://user-images.githubusercontent.com/1041237/43412659-ec9e6d74-93fb-11e8-8288-d646f47df556.png)
 
-3. If a message is shown indicating that no template is available in the template database, proceed with the next building block folder (`Populations`). 
+3. If a message is shown indicating that no template is available in the template database (in other words: if there is no template saved for this building block type), proceed with the next building block folder (`Populations`). 
 4. Otherwise, select all `Individual` building blocks available under the `User Templates` node (select with the mouse  holding the SHIFT key). 
 
 ![image](https://user-images.githubusercontent.com/1041237/43412926-a4fed00c-93fc-11e8-8539-5bb8d5775511.png)
