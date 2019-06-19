@@ -26,7 +26,7 @@ Up to and including version 7.3, the user template database was implemented usin
 At this stage, you should have a PK-Sim project containing all building blocks that were previously saved as templates in the database. Save the project. Please remember the location as you will need to load the project in the next steps. Close PK-Sim.
 
 ### Install PK-Sim 8.0
-1. Once the project with all templates has been created, you can now safely update PK-Sim to the latest version 7.4. Simply install the new OSPSuite Setup.
+1. Once the project with all templates has been created, you can now safely update PK-Sim to the latest version 8.0. Simply install the new OSPSuite Setup.
 
 ### Export all templates in the new template database
 1. Open PK-Sim 8.0
