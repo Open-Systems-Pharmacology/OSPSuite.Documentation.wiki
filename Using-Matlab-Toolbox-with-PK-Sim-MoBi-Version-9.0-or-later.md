@@ -21,8 +21,7 @@ However it is still possible to use the latest available Matlab-Toolbox with PK-
     d. Right click on the created shortcut icon and select `Properties`<br>
 ![](https://user-images.githubusercontent.com/25061876/85222799-4a4deb00-b3be-11ea-9d45-81752090bf9f.png)
 
-    e. In the properties Window, go to the end of the `Target` input field and **enter a blank** followed by `/dev`
-     Then confirm with OK<br>
+    e. In the properties Window, go to the end of the `Target` input field and **enter a blank** followed by `/dev`. Then confirm with OK<br>
 ![](https://user-images.githubusercontent.com/25061876/85222892-d2cc8b80-b3be-11ea-8d89-441bd7cb1633.png)<br><br>
      From now on you can start PK-Sim in development mode by double-clicking on the created shortcut
 
