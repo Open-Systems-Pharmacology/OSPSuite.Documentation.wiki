@@ -8,7 +8,7 @@ However it is still possible to use the latest available Matlab-Toolbox with PK-
 
 2. Create a shortcut for starting PK-Sim in **development mode**
 
-  a. Start Windows Explorer and go to PK-Sim installation folder. 
+    a. Start Windows Explorer and go to PK-Sim installation folder. 
        Default location is **C:\Program Files\Open Systems Pharmacology\PK-Sim X.Y** 
        (e.g. **C:\Program Files\Open Systems Pharmacology\PK-Sim 9.0**)
 
