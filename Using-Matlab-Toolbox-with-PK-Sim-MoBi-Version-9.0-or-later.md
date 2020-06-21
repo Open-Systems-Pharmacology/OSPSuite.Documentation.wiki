@@ -12,16 +12,16 @@ However it is still possible to use the latest available Matlab-Toolbox with PK-
        Default location is **C:\Program Files\Open Systems Pharmacology\PK-Sim X.Y** 
        (e.g. **C:\Program Files\Open Systems Pharmacology\PK-Sim 9.0**)
 
-  b. Right click on PK-Sim application and select `Copy`
+    b. Right click on PK-Sim application and select `Copy`
 ![](https://user-images.githubusercontent.com/25061876/85222707-c267e100-b3bd-11ea-9343-78694ca5bd3e.png)
 
-  c. Switch to your desktop, right click on it and select `Paste Shortcut`
+    c. Switch to your desktop, right click on it and select `Paste Shortcut`
 ![](https://user-images.githubusercontent.com/25061876/85222748-0529b900-b3be-11ea-8f6b-291d0c39e233.png)
 
-  d. Right click on the created shortcut icon and select Properties
+    d. Right click on the created shortcut icon and select Properties
 ![](https://user-images.githubusercontent.com/25061876/85222799-4a4deb00-b3be-11ea-9d45-81752090bf9f.png)
 
-  e. In the properties Window, go to the end of the `Target` input field and **enter a blank** followed by `/dev`
+    e. In the properties Window, go to the end of the `Target` input field and **enter a blank** followed by `/dev`
      Then confirm with OK
 ![](https://user-images.githubusercontent.com/25061876/85222892-d2cc8b80-b3be-11ea-8d89-441bd7cb1633.png)
      From now on you can start PK-Sim in development mode by double-clicking on the created shortcut
